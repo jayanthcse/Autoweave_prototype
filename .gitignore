@@ -1,0 +1,76 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# Node/Frontend
+node_modules/
+web/node_modules/
+web/.next/
+web/.nuxt/
+web/.svelte-kit/
+web/.cache/
+web/dist/
+web/build/
+web/.turbo/
+web/.parcel-cache/
+web/.vite/
+web/coverage/
+
+# Frontend env
+web/.env
+web/.env.local
+web/.env.*.local
+
+# Python/Backend
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.python-version
+.venv/
+venv/
+server/.venv/
+server/venv/
+server/.pytest_cache/
+server/.mypy_cache/
+server/.ruff_cache/
+server/.coverage
+server/htmlcov/
+
+# Backend env
+.env
+.env.*
+server/.env
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Coverage reports
+coverage/
+.pytest_cache/
+
+# Build/Artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Docker
+**/.docker/
+**/.dockerignore.local
+
+# Misc
+*.swp
+*.swo
+~$*
